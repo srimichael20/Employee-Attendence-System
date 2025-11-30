@@ -2,6 +2,10 @@
 
 A complete full-stack Employee Attendance Management System built with React, Node.js, Express, and MongoDB. This system supports role-based access with separate interfaces for Employees and Managers.
 
+Name: SRIMICHAEL ,
+College: SNS College of Engineering ,
+Contact: 6381489175 .
+
 ## 🚀 Features
 
 ### Employee Features
